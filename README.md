@@ -2,9 +2,9 @@
 
 Caça-palavras infantil em português, feito com HTML, CSS e JavaScript. A criança pode jogar no próprio ritmo, pedir uma dica e escolher as opções de som, contraste, animação e tamanho das letras. O jogo funciona no computador e no celular, sem anúncios, cronômetro, cadastro ou coleta de dados.
 
-![Caça-palavras no computador com a palavra ONÇA encontrada](./desktop.png)
+![Caça-palavras no computador com uma palavra encontrada](./desktop.png)
 
-<img src="./celular.png" width="320" alt="Caça-palavras no celular com a palavra LOBO encontrada">
+<img src="./celular.png" width="320" alt="Caça-palavras no celular com uma palavra encontrada">
 
 ## Como jogar
 

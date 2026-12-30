@@ -1,5 +1,5 @@
 const prefix = 'bosque-das-letras-' + self.registration.scope + '-';
-const cacheName = prefix + '1';
+const cacheName = prefix + '2';
 const files = [
   './', './index.html', './estilo.css', './app.js', './jogo.js',
   './manifest.webmanifest', './bosque.webp', './icon-192.png', './icon-512.png'
@@ -12,7 +12,7 @@ self.addEventListener('install', event => {
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const names = await caches.keys();
-    await Promise.all(names.filter(name => name.startsWith(prefix) && name !== cacheName)
+    await Promise.all(names.filter(name => name === 'bosque-das-letras-1' || (name.startsWith(prefix) && name !== cacheName))
       .map(name => caches.delete(name)));
     await self.clients.claim();
   })());
