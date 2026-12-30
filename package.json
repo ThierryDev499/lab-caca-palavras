@@ -1,0 +1,6 @@
+{
+  "name": "bosque-das-letras",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test jogo.test.mjs" }
+}

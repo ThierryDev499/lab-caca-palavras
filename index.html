@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174b3b">
+  <meta name="description" content="Encontre animais, frutas, cores e objetos no Bosque das Letras, um caça-palavras para crianças.">
+  <title>Bosque das Letras | Caça-palavras</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./estilo.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <img src="./icon-192.png" width="45" height="45" alt="">
+        <h1>Bosque das Letras</h1>
+      </div>
+      <nav aria-label="Opções do jogo">
+        <button type="button" id="install" hidden>Instalar</button>
+        <button type="button" id="help"><span class="question" aria-hidden="true">?</span> Como jogar</button>
+        <button type="button" id="settings"><span class="gear" aria-hidden="true">⚙</span> Preferências</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="game" aria-label="Caça-palavras">
+      <div class="controls">
+        <label>Tema
+          <select id="theme">
+            <option value="animais">Animais</option>
+            <option value="frutas">Frutas</option>
+            <option value="cores">Cores</option>
+            <option value="objetos">Objetos</option>
+          </select>
+        </label>
+        <label>Nível
+          <select id="level">
+            <option value="0">Fácil</option>
+            <option value="1">Médio</option>
+            <option value="2">Difícil</option>
+          </select>
+        </label>
+        <button type="button" id="new"><span aria-hidden="true">↻</span> Novo jogo</button>
+      </div>
+
+      <div class="board">
+        <div id="grid" role="grid" aria-label="Letras do caça-palavras" aria-describedby="tip"></div>
+        <p id="tip">Arraste da primeira até a última letra ou toque nas duas.</p>
+      </div>
+
+      <aside class="words" aria-labelledby="title">
+        <div class="word-header">
+          <h2 id="title">Encontre as palavras</h2>
+          <span id="count"></span>
+        </div>
+        <progress id="progress" aria-label="Palavras encontradas"></progress>
+        <ul id="list"></ul>
+        <button type="button" id="hint"><span aria-hidden="true">✦</span> Uma dica</button>
+        <p id="feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+        <img class="illustration" alt="" src="./bosque.webp" width="720" height="480">
+      </aside>
+    </section>
+  </main>
+
+  <dialog id="instructions" aria-labelledby="how">
+    <h2 id="how">Como jogar</h2>
+    <p>Procure as palavras da lista. Cada uma segue uma linha reta.</p>
+    <p><strong>No celular ou com o mouse</strong><br>Arraste da primeira à última letra. Você também pode tocar na primeira e depois na última.</p>
+    <p><strong>Com o teclado</strong><br>Use as setas para andar. Pressione Enter ou Espaço na primeira e na última letra. Esc cancela a seleção.</p>
+    <p><strong>Onde procurar?</strong><br>No fácil, procure para a direita e para baixo. No médio, também há diagonais para baixo. No difícil, as palavras podem começar em qualquer direção.</p>
+    <p>Se quiser ajuda, toque em “Uma dica”. A primeira letra de uma palavra ficará marcada.</p>
+    <button type="button" class="close">Voltar ao jogo</button>
+  </dialog>
+
+  <dialog id="preferences" aria-labelledby="options">
+    <h2 id="options">Preferências</h2>
+    <label><input type="checkbox" id="sound"> Som ao encontrar palavras</label>
+    <label><input type="checkbox" id="motion"> Reduzir animações</label>
+    <label><input type="checkbox" id="contrast"> Aumentar contraste</label>
+    <label><input type="checkbox" id="large"> Letras maiores</label>
+    <button type="button" class="close">Voltar ao jogo</button>
+  </dialog>
+  <noscript>Ative o JavaScript para brincar.</noscript>
+</body>
+</html>
